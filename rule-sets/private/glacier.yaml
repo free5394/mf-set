@@ -1,10 +1,10 @@
 payload:
   - +.glacier.top
   - +.glacier.de5.net
-  - +.discover.ccwu.cc
   - +.gusto.ccwu.cc
-  - +.cfmew.ccwu.cc
   - +.xiaoyumi.eu.cc
   - +.glacier.indevs.in
+  - +.discover.ccwu.cc
+  - +.cfmew.ccwu.cc
   # github proxy
   - gh-proxy.com
