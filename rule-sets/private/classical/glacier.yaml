@@ -5,6 +5,7 @@ payload:
   - DOMAIN-SUFFIX,gusto.ccwu.cc
   - DOMAIN-SUFFIX,cfmew.ccwu.cc
   - DOMAIN-SUFFIX,xiaoyumi.eu.cc
+  - DOMAIN-SUFFIX,glacier.indevs.in
   # github proxy
   - DOMAIN,gh-proxy.com
   # - DOMAIN-SUFFIX,google.com
