@@ -6,3 +6,9 @@
 !
 !
 @@||seismic.ccwu.cc^
+@@||sabbath.ccwu.cc^
+@@||cfmew.ccwu.cc^
+@@||stun.ccwu.cc^
+@@||discover.ccwu.cc^
+@@||gusto.ccwu.cc^
+
