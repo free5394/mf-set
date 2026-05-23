@@ -1,7 +1,6 @@
 payload:
   - +.glacier.top
   - +.glacier.de5.net
-  - +.seismic.ccwu.cc
   - +.glacier.indevs.in
   # github proxy
   - gh-proxy.com
