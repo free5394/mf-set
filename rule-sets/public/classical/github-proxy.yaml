@@ -1,2 +1,4 @@
 payload:
-  - DOMAIN,gh-proxy.com
+  - DOMAIN-SUFFIX,gh-proxy.com
+  - DOMAIN,hk.gh-proxy.org
+  - DOMAIN,testingcf.jsdelivr.net

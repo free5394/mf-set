@@ -1,2 +1,4 @@
 payload:
-  - gh-proxy.com
+  - +.gh-proxy.com
+  - hk.gh-proxy.org
+  - testingcf.jsdelivr.net

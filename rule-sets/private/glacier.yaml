@@ -8,4 +8,6 @@ payload:
   - +.discover.ccwu.cc
   - +. gusto.ccwu.cc
   # github proxy
-  - gh-proxy.com
+  - +.gh-proxy.com
+  - hk.gh-proxy.org
+  - testingcf.jsdelivr.net
