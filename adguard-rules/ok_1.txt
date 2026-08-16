@@ -1,7 +1,6 @@
 !
 ! Title: glacier
 ! Version: 0.0.1
-! Homepage: https://github.com/glacier92xr/mf-set
 ! Last modified: 2026-05-23
 !
 !
