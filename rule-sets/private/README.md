@@ -14,15 +14,20 @@
 
 ```yaml
 rule-providers:
-  glacier:
-    format: yaml
-    behavior: Classical
-    url: >-
-      https://gh-proxy.com/https://raw.githubusercontent.com/glacier92xr/mf-set/refs/heads/main/rule-sets/private/glacier.yaml
-    path: "./rule_provider/glacier.yaml"
-    type: http
-    interval: 86400
+    glacier:
+        format: yaml
+        behavior: Classical
+        url: >-
+            https://testingcf.jsdelivr.net/gh/free5394/mf-set@main/rule-sets/private/glacier.yaml
+        path: "./rule_provider/glacier.yaml"
+        type: http
+        interval: 86400
 
 rules:
-  - RULE-SET,glacier,DIRECT
+    - RULE-SET,glacier,DIRECT
 ```
+
+> [!tip] 规则链接：
+>
+> - [https://testingcf.jsdelivr.net/gh/free5394/mf-set@main/rule-sets/private/glacier.yaml](https://testingcf.jsdelivr.net/gh/free5394/mf-set@main/rule-sets/private/glacier.yaml)
+> - [https://raw.githubusercontent.com/glacier92xr/mf-set/refs/heads/main/rule-sets/private/glacier.yaml](https://raw.githubusercontent.com/glacier92xr/mf-set/refs/heads/main/rule-sets/private/glacier.yaml)
