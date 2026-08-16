@@ -1,12 +1,21 @@
-# IDE配置文件（适配Trae IDE）
-.trae/
-.vscode/
+# idea
 .idea/
 .history/
+.vscode/
+.trae/
 
-# 日志与临时文件
-*.log
-logs/
-Logs/
+# claude
+.claude/
+
+# opencode
+.opencode/
+.omo/
+
+# 锁文件
+*.lock
+
+# 临时文件
 tmp/
-temp/
+
+# 日志
+logs/
