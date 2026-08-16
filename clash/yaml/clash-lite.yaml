@@ -274,19 +274,19 @@ rule-providers:
   fake-ip-filter:
     <<: *DomainYaml
     url: >-
-      https://gh-proxy.com/https://raw.githubusercontent.com/glacier92xr/mf-set/refs/heads/main/rule-sets/public/fake-ip-filter.yaml
+      https://testingcf.jsdelivr.net/gh/free5394/mf-set@main/rule-sets/public/fake-ip-filter.yaml
     path: "./rule_provider/fake-ip-filter.yaml"
 
   category-check:
     <<: *ClassicalYaml
     url: >-
-      https://gh-proxy.com/https://raw.githubusercontent.com/glacier92xr/mf-set/refs/heads/main/rule-sets/public/category-check.yaml
+      https://testingcf.jsdelivr.net/gh/free5394/mf-set@main/rule-sets/public/classical/category-check.yaml
     path: "./rule_provider/category-check.yaml"
 
   glacier:
     <<: *ClassicalYaml
     url: >-
-      https://gh-proxy.com/https://raw.githubusercontent.com/glacier92xr/mf-set/refs/heads/main/rule-sets/private/glacier.yaml
+      https://testingcf.jsdelivr.net/gh/free5394/mf-set@main/rule-sets/private/classical/glacier.yaml
     path: "./rule_provider/glacier.yaml"
 
   category-public-tracker:

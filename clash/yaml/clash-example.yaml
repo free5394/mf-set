@@ -1243,7 +1243,7 @@ rule-providers:
   fake-ip-filter:
     <<: *DomainYaml
     url: >-
-      https://gh-proxy.com/https://raw.githubusercontent.com/glacier92xr/mf-set/refs/heads/main/rule-sets/public/fake-ip-filter.yaml
+      https://testingcf.jsdelivr.net/gh/free5394/mf-set@main/rule-sets/public/fake-ip-filter.yaml
     path: "./rule_provider/fake-ip-filter.yaml"
 
   # 私有规则集（冰河）
@@ -1251,7 +1251,7 @@ rule-providers:
   glacier:
     <<: *ClassicalYaml
     url: >-
-      https://gh-proxy.com/https://raw.githubusercontent.com/glacier92xr/mf-set/refs/heads/main/rule-sets/private/glacier.yaml
+      https://testingcf.jsdelivr.net/gh/free5394/mf-set@main/rule-sets/private/classical/glacier.yaml
     path: "./rule_provider/glacier.yaml"
 
   # 公共 tracker 规则集
