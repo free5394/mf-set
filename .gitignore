@@ -1,8 +1,10 @@
-# idea
+# ide
 .idea/
-.history/
+
+# vscode
 .vscode/
 .trae/
+.history/
 
 # claude
 .claude/
@@ -11,11 +13,9 @@
 .opencode/
 .omo/
 
-# 锁文件
-*.lock
-
 # 临时文件
 tmp/
 
 # 日志
 logs/
+*.log
