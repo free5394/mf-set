@@ -19,6 +19,7 @@ indent_size = 2
 # 针对 Markdown 文件的特殊规则[reference:34]
 [*.md]
 trim_trailing_whitespace = false
+indent_size = 2
 
 # 针对 Makefile 文件的特殊规则[reference:35]
 [Makefile]
