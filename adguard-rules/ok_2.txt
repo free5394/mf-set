@@ -4,7 +4,3 @@
 ! Last modified: 2026-05-23
 !
 !
-@@||static-res.xfinfr.com^$important
-@@||account.xfinfr.com^$important
-@@||maas-api.cn-huabei-1.xf-yun.com^$important
-@@||lf3-cdn-tos.bytegoofy.com^$important
